@@ -1,0 +1,12 @@
+{
+  "slug": "seattle-audit",
+  "nodeId": "seattle-audit",
+  "title": "Seattle spending audit",
+  "shortLabel": "Seattle audit",
+  "question": "Where does Seattle's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-seattle-audit",
+  "benchmarkToolsSha": null
+}
